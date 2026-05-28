@@ -1,0 +1,10 @@
+package space-shooter
+
+pkgs = prelude, base, contrib
+
+modules = Game.Types, Game.Collision, Game.Physics, Game.State,
+          HAL.OLED, HAL.Joystick, HAL.Buzzer, Main
+
+main = Main
+
+executable = spaceshooter
